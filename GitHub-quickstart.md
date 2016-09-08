@@ -4,7 +4,7 @@ Version/source/revision control is a way of letting developers collaborate on pr
 
 Quickstart
 ---
-First, sign up for an account on [GitHub](https://github.com/) if you haven't already.
+First, sign up for an account on [GitHub](https://github.com/) if you haven't already. Then, make sure you are added as a collaborator so you have push access (the owner of the repo can add you).
 
 Next, download Git -- go to https://windows.github.com/ or https://mac.github.com/ (if you have Linux or something else, I assume you know what you are doing).
 
