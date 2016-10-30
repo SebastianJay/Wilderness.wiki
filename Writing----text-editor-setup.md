@@ -1,0 +1,1 @@
+Content for the game will be generated in a custom-developed markup language. If you use a Windows machine, then Notepad++ is the recommended text editor to do your writing on. Here are some steps to set up the Notepad++ environment so it's easier to work with.
