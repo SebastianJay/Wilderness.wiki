@@ -8,4 +8,5 @@ Content for the game will be generated in a custom-developed markup language. If
 6. Import the language document for syntax highlighting of your code. Do this with `Language` -> `Define your language...` -> select the `Import` button -> locate the `design/Wilderness.xml` file within the repo and `Open`. It will say "Import successful," but you may need to restart Notepad++ at this point to see a change. From now on, files with the `.txt` extension will load this language file automatically -- you can also set it manually with `Language` -> `Wilderness`.
 
 Here's an image of what a completed setup might look like.
-[Image here]()
+
+![Image here](https://raw.githubusercontent.com/SebastianJay/Wilderness/0685285e98ea2525438ed3aed1979a126ec529f0/design/npp_setup.png)
